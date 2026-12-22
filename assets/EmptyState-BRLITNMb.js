@@ -1,0 +1,1 @@
+import{t as e}from"./react-FCzbgZ33.js";var t=e();function n({icon:e,text:n,children:r}){return t.jsxs(`div`,{className:`flex flex-col items-center gap-4 px-6 py-14 text-center text-stone-500 dark:text-stone-400`,children:[t.jsx(e,{className:`size-12 text-brand-500`,"aria-hidden":!0}),t.jsx(`p`,{className:`max-w-xs text-base`,children:n}),r]})}export{n as t};
